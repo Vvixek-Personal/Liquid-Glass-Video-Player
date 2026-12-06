@@ -71,3 +71,14 @@ Contributions and suggestions are welcome. Please open an issue to discuss a sub
 ## License
 
 No license file is currently present. Unless a license is added, the repository's contents are not granted an open-source license by default.
+
+---
+
+## Creator & Brand
+
+**Created and maintained by Vivek Singh**  
+**Glow Labs** — independent software projects and product experiments.
+
+- GitHub: [@Vvixek-Personal](https://github.com/Vvixek-Personal)
+
+© 2026 Vivek Singh · Glow Labs. All rights reserved unless a separate license in this repository states otherwise.
