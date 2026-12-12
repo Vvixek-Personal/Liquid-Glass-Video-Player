@@ -1,3 +1,17 @@
+<!-- GLOW-LABS-README-HERO:START -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=205&section=header&color=0%3A0F172A%2C100%3A38BDF8&text=Liquid%20Glass%20Player&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=A%20video%20player%20concept%20in%20the%20making&descAlignY=58&animation=fadeIn" alt="Liquid Glass Player banner" />
+</p>
+<p align="center">
+  <a href="https://github.com/Vvixek-Personal/Liquid-Glass-Video-Player"><img src="https://img.shields.io/github/stars/Vvixek-Personal/Liquid-Glass-Video-Player?style=for-the-badge&logo=github&label=stars" alt="GitHub stars" /></a>
+  <img src="https://img.shields.io/github/commit-activity/t/Vvixek-Personal/Liquid-Glass-Video-Player?style=for-the-badge&logo=git&label=total%20commits" alt="Total commits" />
+  <img src="https://img.shields.io/github/forks/Vvixek-Personal/Liquid-Glass-Video-Player?style=for-the-badge&logo=github&label=forks" alt="Forks" />
+  <img src="https://img.shields.io/github/issues/Vvixek-Personal/Liquid-Glass-Video-Player?style=for-the-badge&logo=github&label=issues" alt="Open issues" />
+  <img src="https://img.shields.io/github/last-commit/Vvixek-Personal/Liquid-Glass-Video-Player/main?style=for-the-badge&logo=github&label=last%20commit" alt="Last commit" />
+  <img src="https://img.shields.io/github/contributors/Vvixek-Personal/Liquid-Glass-Video-Player?style=for-the-badge&logo=github&label=contributors" alt="Contributors" />
+</p>
+<!-- GLOW-LABS-README-HERO:END -->
+
 <div align="center">
 
 # Liquid Glass Video Player
