@@ -122,3 +122,19 @@ Maintained by **Vivek Singh** · **Glow Labs**.
 - **GitHub:** [@Vvixek-Personal](https://github.com/Vvixek-Personal)
 - **Studio:** Glow Labs
 
+---
+
+## Additional project notes
+
+
+## Playback and interface considerations
+
+A video player needs to remain usable while its controls are visible and unobtrusive while content is playing. When refining the interface, consider control discoverability, playback state feedback, timeline accuracy, keyboard access and touch target sizes alongside visual effects.
+
+### Playback verification
+
+Test play and pause, seeking, volume, mute, fullscreen, replay and media loading states where implemented. Include short and long videos, different aspect ratios, portrait clips, missing media and unsupported formats. Check that controls recover correctly after pointer movement, touch interaction and fullscreen transitions.
+
+### Visual and performance quality
+
+Liquid-glass effects should not reduce text contrast or obscure the video. Respect reduced-motion preferences where practical, keep animations lightweight, and verify that overlays adapt to light and dark content. Document browser and codec limitations rather than promising universal playback support.
